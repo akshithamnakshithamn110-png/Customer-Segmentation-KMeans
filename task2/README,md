@@ -1,0 +1,82 @@
+# Customer Segmentation using K-Means Clustering
+
+## 📌 Project Overview
+This project implements the K-Means clustering algorithm to segment customers of a retail store based on their purchase behavior. The goal is to group customers into different clusters using their Annual Income and Spending Score.
+
+Customer segmentation helps businesses understand customer behavior and improve marketing strategies.
+
+---
+
+## 📊 Dataset
+The dataset used in this project is the **Mall Customer Segmentation Dataset** from Kaggle.
+
+It contains the following features:
+- CustomerID
+- Gender
+- Age
+- Annual Income (k$)
+- Spending Score (1-100)
+
+For clustering, the following features were used:
+- Annual Income
+- Spending Score
+
+---
+
+## 🧠 Algorithm Used
+- K-Means Clustering (Unsupervised Machine Learning)
+- Elbow Method to determine the optimal number of clusters
+
+---
+
+## 🛠 Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+---
+
+## 📈 Project Workflow
+1. Import required libraries
+2. Load the dataset using Pandas
+3. Select relevant features
+4. Use the Elbow Method to find optimal clusters
+5. Apply K-Means clustering
+6. Visualize clusters using Matplotlib
+
+---
+
+## 📷 Output
+- Elbow Method Graph
+- Customer Segmentation Scatter Plot with Centroids
+
+---
+
+## 🚀 How to Run the Project
+
+1. Clone the repository:
+   ```
+   git clone <your-repository-link>
+   ```
+
+2. Install required libraries:
+   ```
+   pip install pandas numpy matplotlib scikit-learn
+   ```
+
+3. Run the Python file:
+   ```
+   python Task2.py
+   ```
+
+---
+
+## 🎯 Conclusion
+This project demonstrates how K-Means clustering can be used for customer segmentation to identify distinct customer groups based on purchasing behavior.
+
+---
+
+## 👨‍💻 Internship Task
+This project was completed as part of a Machine Learning Internship task.
